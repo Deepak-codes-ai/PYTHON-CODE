@@ -1,0 +1,4 @@
+mymodule.py mein add(a, b) function banao jo do numbers ka sum print kare.
+main.py mein us function ko import karke add(10, 20) run karo.
+person1 dictionary mein city key add karo aur main.py mein print karo.
+math module se factorial(5) calculate karo.
